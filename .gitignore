@@ -1,0 +1,14 @@
+cat > .gitignore << EOF
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+
+# Entornos virtuales
+venv/
+
+# Archivos de configuración
+.env
+EOF
